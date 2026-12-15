@@ -1,0 +1,38 @@
+<div class="auth-container">
+  <div class="auth-card">
+    <h1>Support Desk</h1>
+    <p>Create your account</p>
+
+    <form (ngSubmit)="onRegister()">
+      <label>Full Name</label>
+      <input type="text" [(ngModel)]="fullName" name="fullName" required />
+
+      <label>Email Address</label>
+      <input type="email" [(ngModel)]="email" name="email" required />
+
+      <label>Password</label>
+      <div style="position: relative;">
+        <input [type]="showPassword ? 'text' : 'password'"
+          [(ngModel)]="password" name="password" required style="width: 100%;" />
+        <span (click)="showPassword = !showPassword"
+          style="position: absolute; right: 10px; top: 8px; cursor: pointer;">
+          {{ showPassword ? '🙈' : '👁️' }}
+        </span>
+      </div>
+
+      <label>Confirm Password</label>
+      <div style="position: relative;">
+        <input [type]="showConfirmPassword ? 'text' : 'password'"
+          [(ngModel)]="confirmPassword" name="confirmPassword" required style="width: 100%;" />
+        <span (click)="showConfirmPassword = !showConfirmPassword"
+          style="position: absolute; right: 10px; top: 8px; cursor: pointer;">
+          {{ showConfirmPassword ? '🙈' : '👁️' }}
+        </span>
+      </div>
+
+      <p *ngIf="errorMessage" style="color: red;">{{ errorMessage }}</p>
+
+      <button type="submit">Register</button>
+    </form>
+  </div>
+</div>

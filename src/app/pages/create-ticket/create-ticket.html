@@ -1,0 +1,55 @@
+<div class="ticket-container">
+
+  <div class="ticket-form">
+
+    <h1>Create New Ticket</h1>
+    <p>Submit your support request below.</p>
+
+    <form (ngSubmit)="submitTicket()">
+
+      <label>Ticket Title</label>
+      <input
+        type="text"
+        name="title"
+        [(ngModel)]="title"
+        placeholder="Enter ticket title"
+        required
+      >
+
+      <label>Description</label>
+      <textarea
+        name="description"
+        [(ngModel)]="description"
+        placeholder="Describe your issue"
+        required>
+      </textarea>
+
+      <label>Category</label>
+      <select name="category" [(ngModel)]="category" required>
+        <option value="">Select Category</option>
+        <option value="Technical">Technical Issue</option>
+        <option value="Payment">Payment Issue</option>
+        <option value="Account">Account Issue</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label>Priority</label>
+      <select name="priority" [(ngModel)]="priority">
+        <option value="Low">Low</option>
+        <option value="Medium">Medium</option>
+        <option value="High">High</option>
+      </select>
+
+      <button type="submit">Submit Ticket</button>
+
+      <a routerLink="/user-dashboard" class="cancel-btn">
+        Cancel
+      </a>
+
+      <p class="message">{{ message }}</p>
+
+    </form>
+
+  </div>
+
+</div>

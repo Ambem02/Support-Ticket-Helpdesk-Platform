@@ -1,0 +1,93 @@
+<div class="dashboard-container">
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <h2>🎧 Support Desk</h2>
+
+    <a class="active" routerLink="/user-dashboard">🏠 Dashboard</a>
+    <a routerLink="/create-ticket">➕ Create Ticket</a>
+    <a routerLink="/ticket-list">📋 My Tickets</a>
+    <a>👤 Profile</a>
+    <a routerLink="/login">🚪 Logout</a>
+  </aside>
+
+  <!-- Main Dashboard -->
+  <main class="main-content">
+
+    <header>
+      <h1>Welcome to Support Desk!</h1>
+      <p>Here's an overview of your tickets.</p>
+    </header>
+
+    <!-- Statistics -->
+    <section class="stats">
+
+      <div class="stat-card">
+        <h3>Total Tickets</h3>
+        <h1>5</h1>
+      </div>
+
+      <div class="stat-card">
+        <h3>Open Tickets</h3>
+        <h1>2</h1>
+      </div>
+
+      <div class="stat-card">
+        <h3>In Progress</h3>
+        <h1>1</h1>
+      </div>
+
+      <div class="stat-card">
+        <h3>Resolved</h3>
+        <h1>2</h1>
+      </div>
+
+    </section>
+
+    <!-- Recent Tickets -->
+    <section class="tickets">
+
+      <h2>My Recent Tickets</h2>
+
+      <table>
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Subject</th>
+            <th>Status</th>
+            <th>Priority</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr>
+            <td>#1001</td>
+            <td>Login Issue</td>
+            <td>Open</td>
+            <td>High</td>
+          </tr>
+
+          <tr>
+            <td>#1002</td>
+            <td>Payment Failure</td>
+            <td>In Progress</td>
+            <td>Medium</td>
+          </tr>
+
+          <tr>
+            <td>#1003</td>
+            <td>Feature Request</td>
+            <td>Resolved</td>
+            <td>Low</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <button routerLink="/create-ticket">
+        + Create New Ticket
+      </button>
+
+    </section>
+
+  </main>
+</div>
