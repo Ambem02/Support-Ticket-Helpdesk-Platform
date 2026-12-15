@@ -49,7 +49,6 @@ Planned Features
 * Notifications for ticket updates.
 
 Project Structure
-
 support-ticket-management-system/
 │
 ├── backend/
@@ -84,9 +83,7 @@ support-ticket-management-system/
 │
 ├── .gitignore
 └── README.md
-
 Prerequisites
-
 Make sure you have the following installed:
 
 * Java JDK 21
